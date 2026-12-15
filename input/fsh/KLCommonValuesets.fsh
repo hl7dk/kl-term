@@ -385,7 +385,6 @@ ValueSet: KLInformationCodes
 Title: "KLOplysningKoder"
 Description: "Information codes from FSIII and FFB (Område, Tema, Generelle oplysninger)"
 * ^experimental = false
-* codes from valueset KLGeneralInformationFSIII
 * codes from valueset KLNursingAreasFSIII
 * codes from valueset KLHomeCareAreasFSIII
 * codes from valueset KLTheraphyAreasFSIII
