@@ -1,10 +1,10 @@
 {
-    "package-id" : "kl.dk.fhir.term",
-    "version" : "2.4.0",
-    "path" : "http://fhir.kl.dk/term/2.4.0",
-    "mode" : "milestone",
-    "status" : "release",
-    "sequence" : "Releases",
-    "desc": "One new concept added to CareSocialCodes",
-    "descmd": "@release-notes.md"
-  }
+  "package-id": "kl.dk.fhir.term",
+  "version": "3.0.0",
+  "path": "http://fhir.kl.dk/term/3.0.0",
+  "mode": "milestone",
+  "status": "release",
+  "sequence": "Releases",
+  "desc": "Finalizes the FSIII simplification: only FK-klassifikation UUIDs are supported, with legacy and invalidated codes removed. Also adds 8 new codes for revised temporary and respite stays (retaining 4 existing codes for transition). Other code systems are unchanged.",
+  "descmd": "@release-notes.md"
+}
