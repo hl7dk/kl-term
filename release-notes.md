@@ -1,4 +1,4 @@
-Version 3.0.0 of KL's terminology IG.
+Version 3.0.0 of KLs terminology IG.
 
 The CodeSystem FSIII has been migrated from FK-klassifikation (EksternTest) on December 8th, 2026. The rest of the code systems are unchanged from the 2.4.0 release.
 
