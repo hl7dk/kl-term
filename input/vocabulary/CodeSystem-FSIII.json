@@ -1120,11 +1120,6 @@
               "definition": "Indsatsen omfatter midlertidig eller permanent anlæggelse af kateter, skylning af kateter, tømning og skift af kateterpose, kontrol af kateterballon samt skift af forbinding og pleje af hud ved indstikssted."
             },
             {
-              "code": "0b379221-87ba-491d-a11d-1e06b7f38ed2",
-              "display": "Vurdering",
-              "definition": "Indsatsen omfatter afdækning og yderligere udredning af evt. behov for særlig indsats. Fx faldudredning, vurdering af risiko for tryksår, søvnmønster og smerteudredning."
-            },
-            {
               "code": "0eda48a1-b117-47d8-b4f0-a2e1fc12a053",
               "display": "Sondeernæring",
               "definition": "Indsatsen omfatter typisk anlæggelse af sonde, indgift af næring og væske via sonde og skift af forbinding og hudpleje ved indstikssted."
@@ -1205,11 +1200,6 @@
               "definition": "Indsatsen omfatter udtagelse af ikke lægeordinerede blodprøver. Det vil typisk dreje sig om kapillærblodprøver som blodsukker, Hgb, og CRP i forbindelse med udredning af akut påvirket borger, samt venøse blodprøver som væsketal, som den er afgrænset i kommunal sygepleje i bekendtgørelse om sygeplejerskers forbeholdte virksomhedsområde og orientering af patientens egen eller behandlende læge."
             },
             {
-              "code": "6735f622-dfe1-4bd8-913c-b1744502649b",
-              "display": "Smertevurdering",
-              "definition": "Indsatsen omfatter afdækning af smerteproblem og identifikation af evt. behov for smertelindring, enten farmakologisk eller nonfarmakologisk."
-            },
-            {
               "code": "7511b78b-1417-4215-9c28-70b4adaee0f8",
               "display": "Hjælp til hjemmemonitorering relateret til sår",
               "definition": "Indsatsen omfatter opsætning af udstyr, instruktion og vejledning af borger samt opfølgning.\n\nEksempler: Opsætning af udstyr, instruktion og vejledning af borger samt opfølgning."
@@ -1250,11 +1240,6 @@
               "definition": "Indsatsen omfatter nonfarmakologisk behandling/lindring af smerter, fx vejledning i visualiseringsøvelser, massage og kulde-/varmebehandling."
             },
             {
-              "code": "ab041568-de64-449b-bd17-0c669f2ad0ac",
-              "display": "Vurdering af søvnmønster",
-              "definition": "Indsatsen omfatter afdækning af evt. søvnproblem og identifikation af evt. behov for særlig indsats."
-            },
-            {
               "code": "b0c840e3-dc65-461e-b176-a3b540cca7ce",
               "display": "Syning af overfladiske hudsår udenfor ansigtet",
               "definition": "Indsatsen omfatter syning af overfladiske hudsår udenfor ansigtet uden lægeordination og fjernelse af sutur i ansigtet, som den er afgrænset i kommunal sygepleje i bekendtgørelse om sygeplejerskers forbeholdte virksomhedsområde og orientering af patientens egen eller behandlende læge."
@@ -1263,11 +1248,6 @@
               "code": "b2634ff3-544b-46e8-8908-b056b3c4e27c",
               "display": "Supplerende udredning",
               "definition": "Indsatsen omfatter en supplerende og mere dybtgående udredning af en konkret helbredstilstand, fx en ernærings-, hukommelsesproblematik, fald eller smerter."
-            },
-            {
-              "code": "b6181e03-c1e5-4822-8836-53b401609606",
-              "display": "Ernæringsscreening",
-              "definition": "Indsatsen omfatter afdækning af evt. ernæringsproblem og identifikation af evt. behov for ernæringsindsats."
             },
             {
               "code": "bce1125d-3f4e-4be4-b1eb-f26b7454b2d2",
